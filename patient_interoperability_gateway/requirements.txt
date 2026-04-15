@@ -1,0 +1,8 @@
+django
+djangorestframework
+psycopg2-binary
+cryptography
+celery
+redis
+djangorestframework-simplejwt
+python-dotenv
